@@ -6,6 +6,10 @@ I'm **Shuvo Roy**, a BCA student studying Cyber Security & Forensics at **Parul 
 
 ## CyberShield X
 
+[![View Project](https://img.shields.io/badge/View_Project-CyberShield_X-FF782D?style=for-the-badge&logo=github&logoColor=white)](https://github.com/shuvoroy-dev/CyberShield-X-Showcase)
+
+[![Demo Video](https://img.shields.io/badge/Watch-Demo_Video-DC3545?style=for-the-badge&logo=youtube&logoColor=white)](https://github.com/shuvoroy-dev/CyberShield-X-Showcase/blob/main/console-tour.mp4)
+
 A local security console I built with Python, Flask and SQLite. It brings Windows events, file changes and incident notes into one place.
 
 ### Investigating a deleted file
